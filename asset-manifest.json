@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/taepang-front/static/css/main.f855e6bc.css",
+    "main.js": "/taepang-front/static/js/main.906f818a.js",
+    "static/js/453.239a3f4c.chunk.js": "/taepang-front/static/js/453.239a3f4c.chunk.js",
+    "static/media/logo.svg": "/taepang-front/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/taepang-front/index.html",
+    "main.f855e6bc.css.map": "/taepang-front/static/css/main.f855e6bc.css.map",
+    "main.906f818a.js.map": "/taepang-front/static/js/main.906f818a.js.map",
+    "453.239a3f4c.chunk.js.map": "/taepang-front/static/js/453.239a3f4c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.906f818a.js"
+  ]
+}
